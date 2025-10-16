@@ -1,0 +1,4 @@
+# Example extensions list
+# One extension identifier per line. You can generate this file automatically using the provided scripts.
+# Example:
+ms-python.python@2025.9.0
